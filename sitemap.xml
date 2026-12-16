@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap for search engines. When you publish an article, add a <url> block for it.
+  Sample articles and the placeholder legal pages are left out on purpose (they are noindex).
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://aisolutionsandautomation.com/</loc></url>
+  <url><loc>https://aisolutionsandautomation.com/blog/</loc></url>
+  <url><loc>https://aisolutionsandautomation.com/contact/</loc></url>
+
+  <!-- Example: <url><loc>https://aisolutionsandautomation.com/blog/my-new-article.html</loc><lastmod>2026-12-20</lastmod></url> -->
+</urlset>
