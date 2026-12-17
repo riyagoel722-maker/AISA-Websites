@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Simple Weekly Review Workflow Using an AI Assistant | AISA</title>
+  <meta name="description" content="Use an AI assistant to turn scattered notes into a clear weekly review and plan, in about thirty minutes, without handing over your judgement.">
+  <link rel="canonical" href="https://aisolutionsandautomation.com/blog/weekly-review-workflow-with-ai.html">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#1B3B8F">
+
+  <!-- Social sharing (Open Graph and X/Twitter) -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AISA – AI Solutions &amp; Automation">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="A Simple Weekly Review Workflow Using an AI Assistant | AISA">
+  <meta property="og:description" content="Use an AI assistant to turn scattered notes into a clear weekly review and plan, in about thirty minutes, without handing over your judgement.">
+  <meta property="og:url" content="https://aisolutionsandautomation.com/blog/weekly-review-workflow-with-ai.html">
+  <meta property="og:image" content="https://aisolutionsandautomation.com/assets/images/og-default.png">
+  <meta property="og:image:alt" content="AISA – AI Solutions &amp; Automation">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="A Simple Weekly Review Workflow Using an AI Assistant | AISA">
+  <meta name="twitter:description" content="Use an AI assistant to turn scattered notes into a clear weekly review and plan, in about thirty minutes, without handing over your judgement.">
+  <meta name="twitter:image" content="https://aisolutionsandautomation.com/assets/images/og-default.png">
+  <meta property="article:published_time" content="2026-12-11">
+  <meta property="article:section" content="Productivity &amp; Workflows">
+  <meta name="author" content="AISA Editorial Team">
+
+  <!-- Icons from the AISA logo kit -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- Fonts: Manrope (headings) and DM Sans (body text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/config.js" defer></script>
+  <script src="/assets/js/articles.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER (same on every page) ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="/" aria-label="AISA – AI Solutions &amp; Automation, home">
+        <img src="/assets/brand/aisa-horizontal-compact-color.svg" alt="AISA – AI Solutions &amp; Automation" width="131" height="46">
+      </a>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog/" aria-current="page">Blog</a></li>
+        </ul>
+      </nav>
+      <div class="header-right">
+        <a class="btn btn--primary header-cta" href="/contact/">Contact Us</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg aria-hidden="true" focusable="false" class="icon icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M4 5h16"/> <path d="M4 12h16"/> <path d="M4 19h16"/> </svg>
+          <svg aria-hidden="true" focusable="false" class="icon icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18"/> <path d="m6 6 12 12"/> </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Mobile">
+      <ul>
+        <li><a href="/">Home <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
+        <li><a href="/blog/" aria-current="page">Blog <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
+        <li><a href="/contact/">Contact Us <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
+      </ul>
+      <div class="mobile-menu-brand">
+        <img src="/assets/brand/aisa-horizontal-compact-color.svg" alt="" width="114" height="40">
+        <p>Discover AI. Automate Work. Build Smarter.</p>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- data-slug must match the file name and the entry in assets/js/articles.js -->
+    <article data-article data-slug="weekly-review-workflow-with-ai">
+      <header class="page-hero article-header">
+        <div class="bg-grid" aria-hidden="true"></div>
+        <div class="container page-hero-inner">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m9 18 6-6-6-6"/> </svg></li>
+            <li><a href="/blog/">Blog</a><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m9 18 6-6-6-6"/> </svg></li>
+            <li><a href="/blog/?category=productivity-workflows">Productivity &amp; Workflows</a><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m9 18 6-6-6-6"/> </svg></li>
+            <li><span aria-current="page">A Simple Weekly Review Workflow Using an AI Assistant</span></li>
+          </ol>
+        </nav>
+          <div class="article-heading">
+            <a class="badge" href="/blog/?category=productivity-workflows">Productivity &amp; Workflows</a>
+            <h1>A Simple Weekly Review Workflow Using an AI Assistant</h1>
+            <p class="lead">Use an AI assistant to turn scattered notes into a clear weekly review and plan, in about thirty minutes, without handing over your judgement.</p>
+            <div class="meta">
+              <span class="author"><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/> <circle cx="12" cy="7" r="4"/> </svg> AISA Editorial Team</span>
+              <span><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M8 2v3"/> <path d="M16 2v3"/> <rect x="3" y="3" width="18" height="18" rx="2"/> <path d="M3 9h18"/> </svg> <time datetime="2026-12-11">11 Dec 2026</time></span>
+              <span><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="10"/> <path d="M12 6v6l4 2"/> </svg> 1 min read</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="container article-main">
+        <!-- Cover image: added automatically from the image (or category) set in assets/js/articles.js -->
+        <div class="article-cover" data-article-cover></div>
+
+        <div class="article-layout">
+          <aside class="toc" aria-label="On this page" data-toc></aside>
+          <div class="article-content">
+            <p class="notice"><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="10"/> <path d="M12 16v-4"/> <path d="M12 8h.01"/> </svg><span><strong>Sample article.</strong> This placeholder shows how articles look on AISA. Replace or delete it before launch (see the README). It is hidden from search engines.</span></p>
+            <div class="article-body">
+            <p>A weekly review is one of the most useful habits for staying on top of work. An AI assistant can make it faster by doing the sorting and summarising, while you make the decisions.</p>
+            <h2 id="step-1-gather-your-raw-notes">Step 1: Gather your raw notes</h2>
+            <p>Collect what happened this week: your task list, meeting notes, key emails and anything you jotted down. Remove confidential details before you paste anything into an AI tool, and check your organisation&#39;s policy on which tools you may use.</p>
+            <h2 id="step-2-ask-for-a-structured-summary">Step 2: Ask for a structured summary</h2>
+            <p>Paste your notes and ask:</p>
+            <blockquote>
+            <p>Organise these notes into: completed work, work in progress, blocked items, and follow-ups I owe other people. Use short bullet points and don&#39;t add anything that isn&#39;t in my notes.</p>
+            </blockquote>
+            <h2 id="step-3-review-and-correct">Step 3: Review and correct</h2>
+            <p>Read the summary carefully. AI can misread shorthand or merge separate items. Correct anything that&#39;s wrong. This step is also where you&#39;ll spot what really mattered this week.</p>
+            <h2 id="step-4-plan-next-week-yourself-with-help">Step 4: Plan next week yourself, with help</h2>
+            <p>Decide your top three priorities for next week. Then ask the assistant to help break each one into concrete first steps, or to draft the follow-up messages you owe.</p>
+            <h2 id="step-5-keep-a-running-log">Step 5: Keep a running log</h2>
+            <p>Save each weekly review in one document. Over time it becomes a useful record for performance reviews, client updates and spotting patterns in where your time goes.</p>
+            <h2 id="why-this-works">Why this works</h2>
+            <p>The assistant handles the tedious part, sorting and rewording, while you keep control of priorities. That balance is a good model for using AI at work more generally.</p>
+            </div>
+            <ul class="tags" aria-label="Topics">
+              <li>productivity</li>
+              <li>planning</li>
+              <li>ai assistant</li>
+            </ul>
+
+            <div class="article-nav">
+              <a class="text-link" href="/blog/"><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m12 19-7-7 7-7"/> <path d="M19 12H5"/> </svg> Back to all articles</a>
+              <a class="text-link" href="/blog/?category=productivity-workflows">More in Productivity &amp; Workflows <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a>
+            </div>
+          </div>
+          <div class="layout-spacer"></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- "Keep reading": filled automatically with related articles -->
+    <section class="related" aria-labelledby="related-heading" data-related hidden>
+      <div class="container">
+        <h2 id="related-heading">Keep reading</h2>
+        <ul class="grid grid--3 cards-grid"></ul>
+      </div>
+    </section>
+
+    <section class="newsletter-strip" aria-labelledby="newsletter-article-heading">
+      <div class="container newsletter-strip-inner">
+        <div>
+          <h2 id="newsletter-article-heading">Stay Updated. Stay Ahead.</h2>
+          <p>Get the latest AI developments, useful tools, automation ideas, and business technology insights delivered to your inbox.</p>
+        </div>
+        <div>
+          <form class="form-inline js-newsletter" novalidate>
+            <div class="form-inline-row">
+              <div>
+                <label class="sr-only" for="newsletter-article">Email address</label>
+                <input id="newsletter-article" type="email" name="email" autocomplete="email" inputmode="email" placeholder="Enter your email address" required>
+              </div>
+              <div class="honeypot" aria-hidden="true">
+                <label for="newsletter-article-website">Website</label>
+                <input id="newsletter-article-website" type="text" name="website" tabindex="-1" autocomplete="off">
+              </div>
+              <button class="btn btn--primary" type="submit">Subscribe Now</button>
+            </div>
+            <div class="form-status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER (same on every page) ============ -->
+  <footer class="site-footer">
+    <div class="bg-grid bg-grid--dark" aria-hidden="true"></div>
+    <div class="container relative">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" aria-label="AISA – AI Solutions &amp; Automation, home">
+            <img src="/assets/brand/aisa-horizontal-reversed.svg" alt="AISA – AI Solutions &amp; Automation" width="267" height="104">
+          </a>
+          <p class="footer-brand-name">AI Solutions &amp; Automation</p>
+          <p class="footer-brand-tagline">Making AI Work Smarter for Your Business.</p>
+        </div>
+        <div class="footer-cols">
+          <nav class="footer-col" aria-label="Main navigation">
+            <h2>Main Navigation</h2>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/contact/">Contact Us</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col" aria-label="Explore">
+            <h2>Explore</h2>
+            <ul>
+              <li><a href="/blog/?category=ai-tools-reviews">AI Tools</a></li>
+              <li><a href="/blog/?category=business-automation">Business Automation</a></li>
+              <li><a href="/blog/?category=ai-news-trends">AI News &amp; Trends</a></li>
+              <li><a href="/#industries">AI for Business</a></li>
+              <li><a href="/blog/?category=ai-guides-tutorials">Guides &amp; Tutorials</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col" aria-label="Legal">
+            <h2>Legal</h2>
+            <ul>
+              <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="/terms-and-conditions.html">Terms &amp; Conditions</a></li>
+              <li><a href="/disclaimer.html">Disclaimer</a></li>
+              <li><a href="/cookie-policy.html">Cookie Policy</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AI Solutions &amp; Automation. All Rights Reserved.</p>
+        <p>Discover AI. Automate Work. Build Smarter.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

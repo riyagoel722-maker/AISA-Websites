@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!--
+    ARTICLE TEMPLATE – see README, "Adding a new article".
+    1. Copy this file into the blog/ folder and rename it, e.g. blog/my-new-article.html
+       (lowercase words joined by hyphens; the file name becomes the web address).
+    2. Change every place marked EDIT below.
+    3. Add the article to assets/js/articles.js and its address to sitemap.xml.
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: title (also og:title and twitter:title below) -->
+  <title>Your article title | AISA</title>
+  <!-- EDIT: description (also og:description and twitter:description below) -->
+  <meta name="description" content="One or two sentences (about 150–160 characters) describing the article.">
+  <!-- EDIT: the article's address (also og:url below) -->
+  <link rel="canonical" href="https://aisolutionsandautomation.com/blog/your-article-name.html">
+  <!-- EDIT: delete the next line when you publish (it keeps this template out of Google) -->
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#1B3B8F">
+
+  <!-- Social sharing (Open Graph and X/Twitter) -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AISA – AI Solutions &amp; Automation">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Your article title | AISA">
+  <meta property="og:description" content="One or two sentences (about 150–160 characters) describing the article.">
+  <meta property="og:url" content="https://aisolutionsandautomation.com/blog/your-article-name.html">
+  <meta property="og:image" content="https://aisolutionsandautomation.com/assets/images/og-default.png">
+  <meta property="og:image:alt" content="AISA – AI Solutions &amp; Automation">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Your article title | AISA">
+  <meta name="twitter:description" content="One or two sentences (about 150–160 characters) describing the article.">
+  <meta name="twitter:image" content="https://aisolutionsandautomation.com/assets/images/og-default.png">
+  <!-- EDIT: publication date, category and author -->
+  <meta property="article:published_time" content="2026-12-16">
+  <meta property="article:section" content="AI Tools &amp; Reviews">
+  <meta name="author" content="AISA Editorial Team">
+
+  <!-- Icons from the AISA logo kit -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- Fonts: Manrope (headings) and DM Sans (body text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/config.js" defer></script>
+  <script src="/assets/js/articles.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER (same on every page) ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="/" aria-label="AISA – AI Solutions &amp; Automation, home">
+        <img src="/assets/brand/aisa-horizontal-compact-color.svg" alt="AISA – AI Solutions &amp; Automation" width="131" height="46">
+      </a>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog/" aria-current="page">Blog</a></li>
+        </ul>
+      </nav>
+      <div class="header-right">
+        <a class="btn btn--primary header-cta" href="/contact/">Contact Us</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg aria-hidden="true" focusable="false" class="icon icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M4 5h16"/> <path d="M4 12h16"/> <path d="M4 19h16"/> </svg>
+          <svg aria-hidden="true" focusable="false" class="icon icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18"/> <path d="m6 6 12 12"/> </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Mobile">
+      <ul>
+        <li><a href="/">Home <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
+        <li><a href="/blog/" aria-current="page">Blog <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
+        <li><a href="/contact/">Contact Us <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
+      </ul>
+      <div class="mobile-menu-brand">
+        <img src="/assets/brand/aisa-horizontal-compact-color.svg" alt="" width="114" height="40">
+        <p>Discover AI. Automate Work. Build Smarter.</p>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- EDIT: data-slug = the file name without .html (must match the entry in assets/js/articles.js) -->
+    <article data-article data-slug="your-article-name">
+      <header class="page-hero article-header">
+        <div class="bg-grid" aria-hidden="true"></div>
+        <div class="container page-hero-inner">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m9 18 6-6-6-6"/> </svg></li>
+            <li><a href="/blog/">Blog</a><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m9 18 6-6-6-6"/> </svg></li>
+            <li><a href="/blog/?category=ai-tools-reviews">AI Tools &amp; Reviews</a><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m9 18 6-6-6-6"/> </svg></li>
+            <li><span aria-current="page">Your article title</span></li>
+          </ol>
+        </nav>
+          <div class="article-heading">
+            <!-- EDIT: category link and name, title, short description, author, date, reading time -->
+            <a class="badge" href="/blog/?category=ai-tools-reviews">AI Tools &amp; Reviews</a>
+            <h1>Your article title</h1>
+            <p class="lead">One or two sentences (about 150–160 characters) describing the article.</p>
+            <div class="meta">
+              <span class="author"><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/> <circle cx="12" cy="7" r="4"/> </svg> AISA Editorial Team</span>
+              <span><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M8 2v3"/> <path d="M16 2v3"/> <rect x="3" y="3" width="18" height="18" rx="2"/> <path d="M3 9h18"/> </svg> <time datetime="2026-12-16">16 Dec 2026</time></span>
+              <span><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="10"/> <path d="M12 6v6l4 2"/> </svg> 5 min read</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="container article-main">
+        <!-- Cover image: added automatically from the image (or category) set in assets/js/articles.js -->
+        <div class="article-cover" data-article-cover></div>
+
+        <div class="article-layout">
+          <aside class="toc" aria-label="On this page" data-toc></aside>
+          <div class="article-content">
+            <!-- EDIT: the article itself goes inside the div below -->
+            <div class="article-body">
+            <p>Start with a short introduction that tells the reader what they'll learn and why it matters.</p>
+
+            <h2 id="first-question">A question-style heading readers would search for</h2>
+            <p>Answer the question clearly in the first sentence or two, then add detail, examples and evidence.</p>
+
+            <h2 id="second-section">Another main section</h2>
+            <p>Use short paragraphs. You can add lists:</p>
+            <ul>
+              <li>First point</li>
+              <li>Second point</li>
+            </ul>
+
+            <h3>A smaller sub-heading</h3>
+            <p>Link to sources like this: <a href="https://example.com" target="_blank" rel="noopener">official documentation</a>.</p>
+
+            <!-- To add an image, put the file in assets/images/articles/ and use:
+            <figure>
+              <img src="/assets/images/articles/my-image.jpg" alt="Describe the image" width="1600" height="900" loading="lazy">
+              <figcaption>Optional caption</figcaption>
+            </figure>
+            -->
+
+            <h2 id="sources">Sources</h2>
+            <ul>
+              <li><a href="https://example.com" target="_blank" rel="noopener">Source name</a></li>
+            </ul>
+            </div>
+            <ul class="tags" aria-label="Topics">
+              <li>example topic</li>
+            </ul>
+
+            <div class="article-nav">
+              <a class="text-link" href="/blog/"><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m12 19-7-7 7-7"/> <path d="M19 12H5"/> </svg> Back to all articles</a>
+              <a class="text-link" href="/blog/?category=ai-tools-reviews">More in AI Tools &amp; Reviews <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a>
+            </div>
+          </div>
+          <div class="layout-spacer"></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- "Keep reading": filled automatically with related articles -->
+    <section class="related" aria-labelledby="related-heading" data-related hidden>
+      <div class="container">
+        <h2 id="related-heading">Keep reading</h2>
+        <ul class="grid grid--3 cards-grid"></ul>
+      </div>
+    </section>
+
+    <section class="newsletter-strip" aria-labelledby="newsletter-article-heading">
+      <div class="container newsletter-strip-inner">
+        <div>
+          <h2 id="newsletter-article-heading">Stay Updated. Stay Ahead.</h2>
+          <p>Get the latest AI developments, useful tools, automation ideas, and business technology insights delivered to your inbox.</p>
+        </div>
+        <div>
+          <form class="form-inline js-newsletter" novalidate>
+            <div class="form-inline-row">
+              <div>
+                <label class="sr-only" for="newsletter-article">Email address</label>
+                <input id="newsletter-article" type="email" name="email" autocomplete="email" inputmode="email" placeholder="Enter your email address" required>
+              </div>
+              <div class="honeypot" aria-hidden="true">
+                <label for="newsletter-article-website">Website</label>
+                <input id="newsletter-article-website" type="text" name="website" tabindex="-1" autocomplete="off">
+              </div>
+              <button class="btn btn--primary" type="submit">Subscribe Now</button>
+            </div>
+            <div class="form-status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER (same on every page) ============ -->
+  <footer class="site-footer">
+    <div class="bg-grid bg-grid--dark" aria-hidden="true"></div>
+    <div class="container relative">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" aria-label="AISA – AI Solutions &amp; Automation, home">
+            <img src="/assets/brand/aisa-horizontal-reversed.svg" alt="AISA – AI Solutions &amp; Automation" width="267" height="104">
+          </a>
+          <p class="footer-brand-name">AI Solutions &amp; Automation</p>
+          <p class="footer-brand-tagline">Making AI Work Smarter for Your Business.</p>
+        </div>
+        <div class="footer-cols">
+          <nav class="footer-col" aria-label="Main navigation">
+            <h2>Main Navigation</h2>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/contact/">Contact Us</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col" aria-label="Explore">
+            <h2>Explore</h2>
+            <ul>
+              <li><a href="/blog/?category=ai-tools-reviews">AI Tools</a></li>
+              <li><a href="/blog/?category=business-automation">Business Automation</a></li>
+              <li><a href="/blog/?category=ai-news-trends">AI News &amp; Trends</a></li>
+              <li><a href="/#industries">AI for Business</a></li>
+              <li><a href="/blog/?category=ai-guides-tutorials">Guides &amp; Tutorials</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col" aria-label="Legal">
+            <h2>Legal</h2>
+            <ul>
+              <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="/terms-and-conditions.html">Terms &amp; Conditions</a></li>
+              <li><a href="/disclaimer.html">Disclaimer</a></li>
+              <li><a href="/cookie-policy.html">Cookie Policy</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AI Solutions &amp; Automation. All Rights Reserved.</p>
+        <p>Discover AI. Automate Work. Build Smarter.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

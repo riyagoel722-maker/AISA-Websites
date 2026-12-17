@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writing Better AI Prompts for Marketing Work | AISA</title>
+  <meta name="description" content="A simple prompt structure marketers can use to get more useful first drafts from AI assistants, plus the checks every draft still needs.">
+  <link rel="canonical" href="https://aisolutionsandautomation.com/blog/writing-better-prompts-for-marketing.html">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#1B3B8F">
+
+  <!-- Social sharing (Open Graph and X/Twitter) -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AISA – AI Solutions &amp; Automation">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Writing Better AI Prompts for Marketing Work | AISA">
+  <meta property="og:description" content="A simple prompt structure marketers can use to get more useful first drafts from AI assistants, plus the checks every draft still needs.">
+  <meta property="og:url" content="https://aisolutionsandautomation.com/blog/writing-better-prompts-for-marketing.html">
+  <meta property="og:image" content="https://aisolutionsandautomation.com/assets/images/og-default.png">
+  <meta property="og:image:alt" content="AISA – AI Solutions &amp; Automation">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Writing Better AI Prompts for Marketing Work | AISA">
+  <meta name="twitter:description" content="A simple prompt structure marketers can use to get more useful first drafts from AI assistants, plus the checks every draft still needs.">
+  <meta name="twitter:image" content="https://aisolutionsandautomation.com/assets/images/og-default.png">
+  <meta property="article:published_time" content="2026-12-12">
+  <meta property="article:section" content="AI for Marketing">
+  <meta name="author" content="AISA Editorial Team">
+
+  <!-- Icons from the AISA logo kit -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- Fonts: Manrope (headings) and DM Sans (body text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/config.js" defer></script>
+  <script src="/assets/js/articles.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER (same on every page) ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="/" aria-label="AISA – AI Solutions &amp; Automation, home">
+        <img src="/assets/brand/aisa-horizontal-compact-color.svg" alt="AISA – AI Solutions &amp; Automation" width="131" height="46">
+      </a>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog/" aria-current="page">Blog</a></li>
+        </ul>
+      </nav>
+      <div class="header-right">
+        <a class="btn btn--primary header-cta" href="/contact/">Contact Us</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg aria-hidden="true" focusable="false" class="icon icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M4 5h16"/> <path d="M4 12h16"/> <path d="M4 19h16"/> </svg>
+          <svg aria-hidden="true" focusable="false" class="icon icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18"/> <path d="m6 6 12 12"/> </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Mobile">
+      <ul>
+        <li><a href="/">Home <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
+        <li><a href="/blog/" aria-current="page">Blog <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
+        <li><a href="/contact/">Contact Us <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
+      </ul>
+      <div class="mobile-menu-brand">
+        <img src="/assets/brand/aisa-horizontal-compact-color.svg" alt="" width="114" height="40">
+        <p>Discover AI. Automate Work. Build Smarter.</p>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- data-slug must match the file name and the entry in assets/js/articles.js -->
+    <article data-article data-slug="writing-better-prompts-for-marketing">
+      <header class="page-hero article-header">
+        <div class="bg-grid" aria-hidden="true"></div>
+        <div class="container page-hero-inner">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m9 18 6-6-6-6"/> </svg></li>
+            <li><a href="/blog/">Blog</a><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m9 18 6-6-6-6"/> </svg></li>
+            <li><a href="/blog/?category=ai-for-marketing">AI for Marketing</a><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m9 18 6-6-6-6"/> </svg></li>
+            <li><span aria-current="page">Writing Better AI Prompts for Marketing Work</span></li>
+          </ol>
+        </nav>
+          <div class="article-heading">
+            <a class="badge" href="/blog/?category=ai-for-marketing">AI for Marketing</a>
+            <h1>Writing Better AI Prompts for Marketing Work</h1>
+            <p class="lead">A simple prompt structure marketers can use to get more useful first drafts from AI assistants, plus the checks every draft still needs.</p>
+            <div class="meta">
+              <span class="author"><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/> <circle cx="12" cy="7" r="4"/> </svg> AISA Editorial Team</span>
+              <span><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M8 2v3"/> <path d="M16 2v3"/> <rect x="3" y="3" width="18" height="18" rx="2"/> <path d="M3 9h18"/> </svg> <time datetime="2026-12-12">12 Dec 2026</time></span>
+              <span><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="10"/> <path d="M12 6v6l4 2"/> </svg> 1 min read</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="container article-main">
+        <!-- Cover image: added automatically from the image (or category) set in assets/js/articles.js -->
+        <div class="article-cover" data-article-cover></div>
+
+        <div class="article-layout">
+          <aside class="toc" aria-label="On this page" data-toc></aside>
+          <div class="article-content">
+            <p class="notice"><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="10"/> <path d="M12 16v-4"/> <path d="M12 8h.01"/> </svg><span><strong>Sample article.</strong> This placeholder shows how articles look on AISA. Replace or delete it before launch (see the README). It is hidden from search engines.</span></p>
+            <div class="article-body">
+            <p>AI assistants can speed up marketing work, but vague requests produce generic results. The difference usually comes down to how much useful context you provide.</p>
+            <h2 id="use-a-simple-structure">Use a simple structure</h2>
+            <p>A dependable prompt includes five parts:</p>
+            <ol>
+            <li><strong>Role:</strong> who the assistant should act as, e.g. <em>an experienced B2B email copywriter</em>.</li>
+            <li><strong>Audience:</strong> who will read the result and what they care about.</li>
+            <li><strong>Goal:</strong> what the piece should achieve.</li>
+            <li><strong>Inputs:</strong> the facts, product details and key messages to use.</li>
+            <li><strong>Format:</strong> length, tone, structure and anything to avoid.</li>
+            </ol>
+            <h2 id="an-example">An example</h2>
+            <blockquote>
+            <p>You are an experienced B2B email copywriter. Write a short email to existing customers of an accounting software company announcing a new reporting feature. Readers are busy finance managers. The goal is to get them to try the feature. Use these facts: [paste your notes]. Keep it under 150 words, friendly and plain-English, with one clear call to action. Don&#39;t make claims that aren&#39;t in the facts I&#39;ve given you.</p>
+            </blockquote>
+            <p>The last sentence matters. It reduces the chance of invented details.</p>
+            <h2 id="ask-for-options-then-refine">Ask for options, then refine</h2>
+            <p>Ask for three different subject lines or openings, pick the strongest, and ask for revisions in plain language: <em>&quot;shorter&quot;</em>, <em>&quot;less formal&quot;</em>, <em>&quot;lead with the benefit&quot;</em>.</p>
+            <h2 id="what-every-draft-still-needs">What every draft still needs</h2>
+            <ul>
+            <li><strong>Fact-check</strong> every claim, number and product detail.</li>
+            <li><strong>Edit for your brand voice</strong> so it sounds like you.</li>
+            <li><strong>Check rights and compliance</strong>, especially for regulated industries.</li>
+            <li><strong>Add what AI can&#39;t know</strong>: your real results, customer stories and opinions.</li>
+            </ul>
+            <p>AI is a good starting point for a draft. Your expertise is what makes it worth reading.</p>
+            </div>
+            <ul class="tags" aria-label="Topics">
+              <li>prompts</li>
+              <li>content marketing</li>
+              <li>copywriting</li>
+            </ul>
+
+            <div class="article-nav">
+              <a class="text-link" href="/blog/"><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m12 19-7-7 7-7"/> <path d="M19 12H5"/> </svg> Back to all articles</a>
+              <a class="text-link" href="/blog/?category=ai-for-marketing">More in AI for Marketing <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a>
+            </div>
+          </div>
+          <div class="layout-spacer"></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- "Keep reading": filled automatically with related articles -->
+    <section class="related" aria-labelledby="related-heading" data-related hidden>
+      <div class="container">
+        <h2 id="related-heading">Keep reading</h2>
+        <ul class="grid grid--3 cards-grid"></ul>
+      </div>
+    </section>
+
+    <section class="newsletter-strip" aria-labelledby="newsletter-article-heading">
+      <div class="container newsletter-strip-inner">
+        <div>
+          <h2 id="newsletter-article-heading">Stay Updated. Stay Ahead.</h2>
+          <p>Get the latest AI developments, useful tools, automation ideas, and business technology insights delivered to your inbox.</p>
+        </div>
+        <div>
+          <form class="form-inline js-newsletter" novalidate>
+            <div class="form-inline-row">
+              <div>
+                <label class="sr-only" for="newsletter-article">Email address</label>
+                <input id="newsletter-article" type="email" name="email" autocomplete="email" inputmode="email" placeholder="Enter your email address" required>
+              </div>
+              <div class="honeypot" aria-hidden="true">
+                <label for="newsletter-article-website">Website</label>
+                <input id="newsletter-article-website" type="text" name="website" tabindex="-1" autocomplete="off">
+              </div>
+              <button class="btn btn--primary" type="submit">Subscribe Now</button>
+            </div>
+            <div class="form-status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER (same on every page) ============ -->
+  <footer class="site-footer">
+    <div class="bg-grid bg-grid--dark" aria-hidden="true"></div>
+    <div class="container relative">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" aria-label="AISA – AI Solutions &amp; Automation, home">
+            <img src="/assets/brand/aisa-horizontal-reversed.svg" alt="AISA – AI Solutions &amp; Automation" width="267" height="104">
+          </a>
+          <p class="footer-brand-name">AI Solutions &amp; Automation</p>
+          <p class="footer-brand-tagline">Making AI Work Smarter for Your Business.</p>
+        </div>
+        <div class="footer-cols">
+          <nav class="footer-col" aria-label="Main navigation">
+            <h2>Main Navigation</h2>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/contact/">Contact Us</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col" aria-label="Explore">
+            <h2>Explore</h2>
+            <ul>
+              <li><a href="/blog/?category=ai-tools-reviews">AI Tools</a></li>
+              <li><a href="/blog/?category=business-automation">Business Automation</a></li>
+              <li><a href="/blog/?category=ai-news-trends">AI News &amp; Trends</a></li>
+              <li><a href="/#industries">AI for Business</a></li>
+              <li><a href="/blog/?category=ai-guides-tutorials">Guides &amp; Tutorials</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col" aria-label="Legal">
+            <h2>Legal</h2>
+            <ul>
+              <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="/terms-and-conditions.html">Terms &amp; Conditions</a></li>
+              <li><a href="/disclaimer.html">Disclaimer</a></li>
+              <li><a href="/cookie-policy.html">Cookie Policy</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AI Solutions &amp; Automation. All Rights Reserved.</p>
+        <p>Discover AI. Automate Work. Build Smarter.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
