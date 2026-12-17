@@ -19,7 +19,7 @@
     date         Publication date, "YYYY-MM-DD"
     readingTime  Minutes to read (about 220 words per minute)
     author       Author name
-    image        Optional: "/assets/images/articles/my-article.jpg" (1600×900).
+    image        Optional: "assets/images/articles/my-article.jpg" (1600×900).
                  Leave "" to show a branded cover for the category.
     imageAlt     Describe the image (needed if you add one)
     tags         Optional list of topic words, used by search

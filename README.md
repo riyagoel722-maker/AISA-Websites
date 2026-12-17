@@ -56,9 +56,11 @@ CNAME                         Tells GitHub Pages your domain name
 
 ## 2. Preview the site on your computer
 
-The site uses addresses that start with `/` (for example `/blog/`), so it needs a small local web server. Double-clicking `index.html` will open it without styles.
+All links and file paths are relative (for example `blog/index.html` or `../assets/css/style.css`), so you can simply **double-click `index.html`** and the site opens with full styling. The same files also work on your own domain and on a `username.github.io/repo-name/` address.
 
-**Easiest: Visual Studio Code + Live Server**
+**Rule for new files:** never start a link or image path with `/`. In an article (inside `blog/`), go up one folder with `../`, for example `../assets/images/articles/my-image.jpg`.
+
+**Optional, closer to the live site: Visual Studio Code + Live Server**
 1. Install [Visual Studio Code](https://code.visualstudio.com) (free).
 2. In VS Code, open **Extensions** (the squares icon), search **Live Server** (by Ritwick Dey) and install it.
 3. **File → Open Folder…** and choose the `aisa-website` folder.
@@ -134,7 +136,7 @@ The blog, the home page "Latest Insights" and the "Keep reading" section update 
 
 **Categories** (use exactly one of these slugs): `ai-news-trends`, `ai-tools-reviews`, `business-automation`, `ai-for-marketing`, `productivity-workflows`, `ai-guides-tutorials`.
 
-**Images (optional):** put a 1600×900 px JPG or WebP in `assets/images/articles/` and set `image: "/assets/images/articles/my-image.jpg"` and a short `imageAlt` description. Without an image, a branded cover for the category is shown, so you never need stock photos. To use it for social sharing too, change `og:image` and `twitter:image` in the article's `<head>`.
+**Images (optional):** put a 1600×900 px JPG or WebP in `assets/images/articles/` and set `image: "assets/images/articles/my-image.jpg"` (no `/` at the start) and a short `imageAlt` description. Without an image, a branded cover for the category is shown, so you never need stock photos. To use it for social sharing too, change `og:image` and `twitter:image` in the article's `<head>`.
 
 ### Step 3: Add it to the sitemap
 Open `sitemap.xml` and add a line before `</urlset>`:
@@ -161,7 +163,7 @@ GitHub Pages hosts static websites for free.
 
 **Updating the site later:** upload the changed files the same way (or edit a file directly on GitHub with the pencil icon). The live site updates in about a minute.
 
-**Before your own domain works:** the site will be at `https://<your-username>.github.io/aisa-website/`, where styles and links won't load correctly because the site expects to be at the root of a domain. That's normal; it works once the custom domain is connected.
+**Before your own domain works:** the site is at `https://<your-username>.github.io/<repo-name>/` and works fully there too, because all paths are relative.
 
 **Other hosts:** Netlify, Cloudflare Pages or any ordinary web hosting also work. Upload the folder contents to the site's root (often `public_html`). The `CNAME` file is only used by GitHub Pages.
 
@@ -233,7 +235,7 @@ Have your policies checked for the countries you serve.
 
 ## 10. Troubleshooting
 
-- **The site has no styling when I open `index.html`:** preview it with Live Server or a local server (section 2), not by double-clicking.
+- **The site has no styling or the logo is broken:** a link or file path probably starts with `/`. Remove the leading `/` (use `../` inside `blog/` and `contact/`). Also check that the `assets` folder was uploaded with its subfolders.
 - **A new article doesn't appear on the blog:** check its entry in `articles.js` (commas between entries, quotes around text) and that `category` is one of the six slugs exactly. In the browser, press `F12` → **Console** to see any error.
 - **The article page has no cover or "Keep reading":** the `data-slug` in the article file must match its `slug` in `articles.js`.
 - **The contact form says it isn't connected:** add your key to `assets/js/config.js` and publish the change.

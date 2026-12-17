@@ -39,6 +39,20 @@
     "book-open": "<svg aria-hidden=\"true\" focusable=\"false\" class=\"icon\" xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M12 5v16\"/> <path d=\"M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z\"/> </svg>"
   };
 
+  /* ---------- site base ----------
+     All links are relative, so the site works on the custom domain, on
+     username.github.io/repo-name/ and when opened straight from a folder.
+     BASE is the site's home folder, worked out from where main.js loaded. */
+  var BASE = (function () {
+    var el = document.querySelector('script[src$="assets/js/main.js"]');
+    return el ? el.src.replace(/assets\/js\/main\.js(\?.*)?$/, "") : "";
+  })();
+  // Turns a site path such as "assets/images/x.jpg" or "/assets/images/x.jpg" into a working link
+  function siteUrl(p) {
+    if (/^(https?:)?\/\//.test(p)) return p;
+    return BASE + String(p).replace(/^\/+/, "");
+  }
+
   /* ---------- small helpers ---------- */
   function $(sel, root) {
     return (root || document).querySelector(sel);
@@ -62,15 +76,18 @@
     return { slug: slug, name: slug, icon: "book-open", description: "" };
   }
   function categoryHref(slug) {
-    return "/blog/?category=" + encodeURIComponent(slug);
+    return BASE + "blog/index.html?category=" + encodeURIComponent(slug);
   }
   function formatDate(date) {
     var p = String(date).split("-");
     var d = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2]));
     return d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
   }
+  function articlePath(a) {
+    return "blog/" + a.slug + ".html";
+  }
   function articleUrl(a) {
-    return "/blog/" + a.slug + ".html";
+    return BASE + articlePath(a);
   }
 
   /* ======================================================================
@@ -120,7 +137,7 @@
     var cls = "cover cover--" + esc(a.category) + (extraClass ? " " + extraClass : "");
     if (a.image) {
       return (
-        '<div class="' + cls + '"><img src="' + esc(a.image) + '" alt="' + esc(a.imageAlt || a.title) +
+        '<div class="' + cls + '"><img src="' + esc(siteUrl(a.image)) + '" alt="' + esc(a.imageAlt || a.title) +
         '" loading="lazy" width="1600" height="900"></div>'
       );
     }
@@ -408,7 +425,7 @@
     // Structured data (BlogPosting + breadcrumbs) for Google
     if (current) {
       var site = (CONFIG.siteUrl || window.location.origin).replace(/\/$/, "");
-      var url = site + articleUrl(current);
+      var url = site + "/" + articlePath(current);
       var catInfo = category(current.category);
       var schema = [
         {
@@ -418,7 +435,7 @@
           mainEntityOfPage: { "@type": "WebPage", "@id": url },
           headline: current.title,
           description: current.description,
-          image: [site + (current.image || "/assets/images/og-default.png")],
+          image: [/^https?:/.test(current.image || "") ? current.image : site + "/" + String(current.image || "assets/images/og-default.png").replace(/^\/+/, "")],
           datePublished: current.date,
           dateModified: current.updated || current.date,
           author: current.author === "AISA Editorial Team" || !current.author
