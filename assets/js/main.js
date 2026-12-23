@@ -53,6 +53,15 @@
     return BASE + String(p).replace(/^\/+/, "");
   }
 
+  // Links point at folders ("blog/"), the same addresses Google sees. A site opened
+  // straight from a computer folder has no server to find index.html, so add it there.
+  if (window.location.protocol === "file:") {
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a[href]");
+      if (a && a.protocol === "file:" && /\/$/.test(a.pathname)) a.pathname += "index.html";
+    }, true);
+  }
+
   /* ---------- small helpers ---------- */
   function $(sel, root) {
     return (root || document).querySelector(sel);
@@ -76,7 +85,7 @@
     return { slug: slug, name: slug, icon: "book-open", description: "" };
   }
   function categoryHref(slug) {
-    return BASE + "blog/index.html?category=" + encodeURIComponent(slug);
+    return BASE + "blog/?category=" + encodeURIComponent(slug);
   }
   function formatDate(date) {
     var p = String(date).split("-");

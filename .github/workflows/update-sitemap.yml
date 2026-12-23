@@ -1,0 +1,39 @@
+# After every change to the site, rebuilds sitemap.xml and the article links.
+name: Update sitemap
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-sitemap
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the full history gives each page its real last-changed date
+      - run: node _scripts/update-site.mjs
+      - name: Publish the update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Everything is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sitemap.xml index.html blog/index.html
+          git commit -m "Update sitemap and article links"
+          git pull --rebase
+          git push
+          # A push made by a workflow doesn't start a GitHub Pages build, so ask for one.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

@@ -7,7 +7,7 @@
 
     1. Create its page in the blog/ folder (copy _templates/article-template.html).
     2. Add an entry below (copy an existing one, keep the commas).
-    3. Add its address to sitemap.xml.
+    3. That's it: sitemap.xml updates itself after you publish.
 
   Order doesn't matter: articles are always shown newest first, by "date".
 

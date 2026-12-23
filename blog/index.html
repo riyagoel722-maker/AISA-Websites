@@ -63,17 +63,17 @@
   <!-- ============ HEADER (same on every page) ============ -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="../index.html" aria-label="AISA – AI Solutions &amp; Automation, home">
+      <a class="logo" href="../" aria-label="AISA – AI Solutions &amp; Automation, home">
         <img src="../assets/brand/aisa-horizontal-compact-color.svg" alt="AISA – AI Solutions &amp; Automation" width="131" height="46">
       </a>
       <nav class="nav" aria-label="Main">
         <ul>
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="../blog/index.html" aria-current="page">Blog</a></li>
+          <li><a href="../">Home</a></li>
+          <li><a href="../blog/" aria-current="page">Blog</a></li>
         </ul>
       </nav>
       <div class="header-right">
-        <a class="btn btn--primary header-cta" href="../contact/index.html">Contact Us</a>
+        <a class="btn btn--primary header-cta" href="../contact/">Contact Us</a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
           <svg aria-hidden="true" focusable="false" class="icon icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M4 5h16"/> <path d="M4 12h16"/> <path d="M4 19h16"/> </svg>
           <svg aria-hidden="true" focusable="false" class="icon icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18"/> <path d="m6 6 12 12"/> </svg>
@@ -84,9 +84,9 @@
   <div class="mobile-menu" id="mobile-menu" hidden>
     <nav aria-label="Mobile">
       <ul>
-        <li><a href="../index.html">Home <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
-        <li><a href="../blog/index.html" aria-current="page">Blog <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
-        <li><a href="../contact/index.html">Contact Us <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
+        <li><a href="../">Home <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
+        <li><a href="../blog/" aria-current="page">Blog <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
+        <li><a href="../contact/">Contact Us <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/> </svg></a></li>
       </ul>
       <div class="mobile-menu-brand">
         <img src="../assets/brand/aisa-horizontal-compact-color.svg" alt="" width="114" height="40">
@@ -102,7 +102,7 @@
       <div class="container page-hero-inner">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <ol>
-            <li><a href="../index.html">Home</a><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m9 18 6-6-6-6"/> </svg></li>
+            <li><a href="../">Home</a><svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m9 18 6-6-6-6"/> </svg></li>
             <li><span aria-current="page">Blog</span></li>
           </ol>
         </nav>
@@ -137,7 +137,36 @@
 
         <!-- Articles are added here automatically from assets/js/articles.js -->
         <div id="blog-results" aria-live="polite">
-          <noscript><p class="empty-note" style="margin-top:48px">Please turn on JavaScript to browse and search the articles.</p></noscript>
+          <!-- The plain list below is for search engines and visitors without JavaScript. main.js replaces it with the full design. -->
+          <h2 class="sr-only">All articles</h2>
+          <ul class="grid grid--3" style="margin-top:48px">
+          <!-- ARTICLE LINKS START (filled in by _scripts/update-site.mjs) -->
+          <li><article class="article-card"><div class="article-card-body">
+            <h3><a class="stretched" href="how-to-find-tasks-worth-automating.html">How to Find the Tasks in Your Business That Are Worth Automating</a></h3>
+            <p class="excerpt">A simple way to list your repetitive work, score each task and pick a first automation that saves time without creating new risks.</p>
+          </div></article></li>
+          <li><article class="article-card"><div class="article-card-body">
+            <h3><a class="stretched" href="how-to-evaluate-an-ai-tool-before-paying.html">How to Evaluate an AI Tool Before You Pay for It</a></h3>
+            <p class="excerpt">A practical checklist for judging any AI tool on your own tasks: purpose, output quality, limits, data handling and real value for money.</p>
+          </div></article></li>
+          <li><article class="article-card"><div class="article-card-body">
+            <h3><a class="stretched" href="reading-ai-announcements-critically.html">How to Read AI Announcements Without Getting Caught by the Hype</a></h3>
+            <p class="excerpt">Separate confirmed facts from marketing and rumours when a new AI model or feature is announced, with a short checklist you can reuse.</p>
+          </div></article></li>
+          <li><article class="article-card"><div class="article-card-body">
+            <h3><a class="stretched" href="writing-better-prompts-for-marketing.html">Writing Better AI Prompts for Marketing Work</a></h3>
+            <p class="excerpt">A simple prompt structure marketers can use to get more useful first drafts from AI assistants, plus the checks every draft still needs.</p>
+          </div></article></li>
+          <li><article class="article-card"><div class="article-card-body">
+            <h3><a class="stretched" href="weekly-review-workflow-with-ai.html">A Simple Weekly Review Workflow Using an AI Assistant</a></h3>
+            <p class="excerpt">Use an AI assistant to turn scattered notes into a clear weekly review and plan, in about thirty minutes, without handing over your judgement.</p>
+          </div></article></li>
+          <li><article class="article-card"><div class="article-card-body">
+            <h3><a class="stretched" href="what-is-a-large-language-model.html">What Is a Large Language Model? A Plain-English Guide</a></h3>
+            <p class="excerpt">What large language models are, how they generate text, what they're good at, and the limitations to keep in mind when you use them at work.</p>
+          </div></article></li>
+          <!-- ARTICLE LINKS END -->
+          </ul>
         </div>
       </div>
     </div>
@@ -174,7 +203,7 @@
     <div class="container relative">
       <div class="footer-top">
         <div class="footer-brand">
-          <a href="../index.html" aria-label="AISA – AI Solutions &amp; Automation, home">
+          <a href="../" aria-label="AISA – AI Solutions &amp; Automation, home">
             <img src="../assets/brand/aisa-horizontal-reversed.svg" alt="AISA – AI Solutions &amp; Automation" width="267" height="104">
           </a>
           <p class="footer-brand-name">AI Solutions &amp; Automation</p>
@@ -184,19 +213,19 @@
           <nav class="footer-col" aria-label="Main navigation">
             <h2>Main Navigation</h2>
             <ul>
-              <li><a href="../index.html">Home</a></li>
-              <li><a href="../blog/index.html">Blog</a></li>
-              <li><a href="../contact/index.html">Contact Us</a></li>
+              <li><a href="../">Home</a></li>
+              <li><a href="../blog/">Blog</a></li>
+              <li><a href="../contact/">Contact Us</a></li>
             </ul>
           </nav>
           <nav class="footer-col" aria-label="Explore">
             <h2>Explore</h2>
             <ul>
-              <li><a href="../blog/index.html?category=ai-tools-reviews">AI Tools</a></li>
-              <li><a href="../blog/index.html?category=business-automation">Business Automation</a></li>
-              <li><a href="../blog/index.html?category=ai-news-trends">AI News &amp; Trends</a></li>
-              <li><a href="../index.html#industries">AI for Business</a></li>
-              <li><a href="../blog/index.html?category=ai-guides-tutorials">Guides &amp; Tutorials</a></li>
+              <li><a href="../blog/?category=ai-tools-reviews">AI Tools</a></li>
+              <li><a href="../blog/?category=business-automation">Business Automation</a></li>
+              <li><a href="../blog/?category=ai-news-trends">AI News &amp; Trends</a></li>
+              <li><a href="../#industries">AI for Business</a></li>
+              <li><a href="../blog/?category=ai-guides-tutorials">Guides &amp; Tutorials</a></li>
             </ul>
           </nav>
           <nav class="footer-col" aria-label="Legal">

@@ -1,6 +1,6 @@
 # AISA – AI Solutions & Automation website
 
-The website for **aisolutionsandautomation.com**, built with plain **HTML, CSS and JavaScript**. There is nothing to install, no build step and no server code: upload the files and the site works.
+The website for **aisolutionsandautomation.com**, built with plain **HTML, CSS and JavaScript**. There is nothing to install, no build step and no server code: upload the files and the site works. After each change GitHub refreshes the sitemap by itself.
 
 - **Pages:** Home, Blog and Contact Us, plus blog articles and four legal pages
 - **Hosting:** free on GitHub Pages with your own domain (or any static host)
@@ -44,7 +44,8 @@ assets/js/main.js             Menu, blog search and filters, forms (no need to e
 assets/brand/                 AISA logo files from the logo kit (unchanged)
 assets/images/                Social sharing image, and a folder for article images
 favicon.ico, favicon.svg, apple-touch-icon.png   Icons from the logo kit
-sitemap.xml, robots.txt       For search engines
+sitemap.xml, robots.txt       For search engines (the sitemap is generated, don't edit it)
+_scripts/, .github/           Update the sitemap and article links after every change
 CNAME                         Tells GitHub Pages your domain name
 ```
 
@@ -56,7 +57,7 @@ CNAME                         Tells GitHub Pages your domain name
 
 ## 2. Preview the site on your computer
 
-All links and file paths are relative (for example `blog/index.html` or `../assets/css/style.css`), so you can simply **double-click `index.html`** and the site opens with full styling. The same files also work on your own domain and on a `username.github.io/repo-name/` address.
+All links and file paths are relative (for example `blog/` or `../assets/css/style.css`), so you can simply **double-click `index.html`** and the site opens with full styling. The same files also work on your own domain and on a `username.github.io/repo-name/` address.
 
 **Rule for new files:** never start a link or image path with `/`. In an article (inside `blog/`), go up one folder with `../`, for example `../assets/images/articles/my-image.jpg`.
 
@@ -96,7 +97,7 @@ Spam protection: a hidden "honeypot" field stops most bots. Web3Forms also offer
 
 ## 4. Adding a new article
 
-An article needs three small steps. Always use the same **article name** (lowercase words joined by hyphens), e.g. `chatgpt-vs-claude-for-writing`.
+An article needs two small steps. Always use the same **article name** (lowercase words joined by hyphens), e.g. `chatgpt-vs-claude-for-writing`.
 
 ### Step 1: Create the article page
 1. Copy `_templates/article-template.html` into the `blog/` folder and rename it to `blog/chatgpt-vs-claude-for-writing.html`.
@@ -138,14 +139,11 @@ The blog, the home page "Latest Insights" and the "Keep reading" section update 
 
 **Images (optional):** put a 1600×900 px JPG or WebP in `assets/images/articles/` and set `image: "assets/images/articles/my-image.jpg"` (no `/` at the start) and a short `imageAlt` description. Without an image, a branded cover for the category is shown, so you never need stock photos. To use it for social sharing too, change `og:image` and `twitter:image` in the article's `<head>`.
 
-### Step 3: Add it to the sitemap
-Open `sitemap.xml` and add a line before `</urlset>`:
-```xml
-  <url><loc>https://aisolutionsandautomation.com/blog/chatgpt-vs-claude-for-writing.html</loc><lastmod>2026-12-20</lastmod></url>
-```
+### The sitemap updates itself
+A minute or two after you publish a change, GitHub rebuilds `sitemap.xml` (with the date each page last changed) and the article links in the blog and home page. The run is listed in the repository's **Actions** tab as "Update sitemap". A yellow warning there means a page needs attention, for example an article that still has its `noindex` line.
 
 ### Sample articles
-The six articles in `blog/` are **samples** (`sample: true`). They show how the blog looks, contain no invented statistics or testing claims, are hidden from Google (`noindex`) and aren't in the sitemap. Each shows a yellow "Sample article" notice. Before launch, delete them (the `.html` files and their entries in `articles.js`) or rewrite them properly (remove the notice and the `noindex` line, set `sample: false`, and add them to the sitemap).
+The six articles in `blog/` are **samples** (`sample: true`). They show how the blog looks, contain no invented statistics or testing claims, are hidden from Google (`noindex`) and aren't in the sitemap. Each shows a yellow "Sample article" notice. Before launch, delete them (the `.html` files and their entries in `articles.js`) or rewrite them properly (remove the notice and the `noindex` line, and set `sample: false`). They then join the sitemap automatically.
 
 ---
 
@@ -210,7 +208,7 @@ GitHub Pages hosts static websites for free.
 **Legal pages:** `privacy-policy.html`, `terms-and-conditions.html`, `disclaimer.html` and `cookie-policy.html` currently say the page is being finalised. To publish a policy:
 1. Replace the `<div class="legal-box">…</div>` block with your text (use `<h2>`, `<p>` and `<ul>`; you can wrap it in `<div class="article-body">` for the article styling).
 2. Delete the line `<meta name="robots" content="noindex, follow">`.
-3. Add the page's address to `sitemap.xml`.
+The page then joins the sitemap automatically.
 
 Have your policies checked for the countries you serve.
 
@@ -223,13 +221,14 @@ Have your policies checked for the countries you serve.
 - Unique title, meta description and canonical address on every page
 - Open Graph and X/Twitter card tags for link previews
 - Structured data for Google: Organization and WebSite (home), BreadcrumbList (inner pages), BlogPosting (articles, added by `main.js`)
-- `sitemap.xml` with only real, indexable pages, and `robots.txt`
+- `sitemap.xml` with only real, indexable pages and their last-changed dates, rebuilt automatically, and `robots.txt`
+- One address per page: links use `/blog/`, never `/blog/index.html`
 - One `<h1>` per page and a logical heading order; semantic HTML and accessible menus and forms
 - Sample articles, the article template and the placeholder legal pages are kept out of Google with `noindex`
 - Custom 404 page (GitHub Pages serves `404.html` automatically)
 - Fast and light: no frameworks, one CSS file and one small script
 
-**One trade-off to know about:** the article cards on the blog and home page are added by JavaScript from `articles.js`. Google renders JavaScript and will see them, and every article is also listed in `sitemap.xml`, which is why step 3 of "Adding a new article" matters. The article pages themselves are complete static HTML.
+The designed article cards on the blog and home page are added by JavaScript from `articles.js`. The same links are also written into the HTML, so search engines and AI crawlers that don't run JavaScript can still reach every article.
 
 ---
 
